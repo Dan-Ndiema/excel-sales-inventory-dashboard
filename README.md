@@ -1,6 +1,6 @@
 # Sales & Inventory Dashboard: Kenyan Electronics Retailer
 
-![Dashboard](images/dashboard.png)
+![Dashboard](Images/dashboard.png)
 
 Project: An Excel analysis of 400 sales transactions (synthetic sample data) covering sales, profitability and inventory for a fictional Kenyan electronics retailer, January to December [2025].
 
